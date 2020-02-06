@@ -1,6 +1,6 @@
 *This Wiki is a Work in Progress, and will be updated*
 
-![Examples](https://github.com/SpaceK33z/web-to-plex/blob/master/example.png)
+![Examples](https://github.com/webtoplex/browser-extension/blob/master/example.png)
 
 ### All `v3.4` and below versions will need to be updated manually and are *not* backwards compatible.
 
@@ -35,16 +35,16 @@ Optionally, you can configure your NZB Manager(s) (see support table) in the ext
 ### Easy login
 When filling out the options, you can log into Plex, use an access token, or use Ombi (if setup).
 
-### Download (![download icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/16.png))
+### Download (![download icon](https://github.com/webtoplex/browser-extension/blob/master/src/img/16.png))
 On certain sites (denoted with the "download" icon), you can choose to save media directly, versus waiting for your NZB manager to find the item.
 
-### Plex It! (![plex it icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/plexit.16.png))
+### Plex It! (![plex it icon](https://github.com/webtoplex/browser-extension/blob/master/src/img/plexit.16.png))
 Click the icon to open **Plex It!** (left sidebar), click it again to add the current item(s) to your watch-list.
 
-### Hide Web to Plex (![hide icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/hide.16.png))
+### Hide Web to Plex (![hide icon](https://github.com/webtoplex/browser-extension/blob/master/src/img/hide.16.png))
 Use this to hide the **Web to Plex** button so that it isn't as distracting on sites like Netflix.
 
-### Reload Web to Plex (![reload icon](https://github.com/SpaceK33z/web-to-plex/blob/master/src/img/reload.16.png))
+### Reload Web to Plex (![reload icon](https://github.com/webtoplex/browser-extension/blob/master/src/img/reload.16.png))
 Use this to reload **Web to Plex** on the current page. This can sometimes fix loading issues or caching errors.
 
 ### Right Click | Find **this**

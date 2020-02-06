@@ -14,40 +14,40 @@
 <summary><strong>Settings</strong></summary>
 
 * Advance Settings
-    * [API Keys](/SpaceK33z/web-to-plex/wiki/-Advance-API)
-    * [Data Handling](/SpaceK33z/web-to-plex/wiki/-Advance-Data)
-    * [Developer Mode](/SpaceK33z/web-to-plex/wiki/-Advance-Developer)
+    * [API Keys](/webtoplex/browser-extension/wiki/-Advance-API)
+    * [Data Handling](/webtoplex/browser-extension/wiki/-Advance-Data)
+    * [Developer Mode](/webtoplex/browser-extension/wiki/-Advance-Developer)
 * Manager Settings
     * CouchPotato Settings
-        * [Login Settings](/SpaceK33z/web-to-plex/wiki/-CouchPotato-Login)
+        * [Login Settings](/webtoplex/browser-extension/wiki/-CouchPotato-Login)
     * Medusa Settings
-        * [Login Settings](/SpaceK33z/web-to-plex/wiki/-Medusa-Login)
+        * [Login Settings](/webtoplex/browser-extension/wiki/-Medusa-Login)
     * Ombi Settings
-        * [Login Settings](/SpaceK33z/web-to-plex/wiki/-Ombi-Login)
+        * [Login Settings](/webtoplex/browser-extension/wiki/-Ombi-Login)
     * Radarr Settings
-        * [Login Settings](/SpaceK33z/web-to-plex/wiki/-Radarr-Login)
+        * [Login Settings](/webtoplex/browser-extension/wiki/-Radarr-Login)
     * Sick Beard Settings
-        * [Login Settings](/SpaceK33z/web-to-plex/wiki/-SickBeard-Login)
+        * [Login Settings](/webtoplex/browser-extension/wiki/-SickBeard-Login)
     * Sonarr Settings
-        * [Login Settings](/SpaceK33z/web-to-plex/wiki/-Sonarr-Login)
+        * [Login Settings](/webtoplex/browser-extension/wiki/-Sonarr-Login)
     * Watcher Settings
-        * [Login Settings](/SpaceK33z/web-to-plex/wiki/-Watcher-Login)
+        * [Login Settings](/webtoplex/browser-extension/wiki/-Watcher-Login)
 * Plex Settings
-    * [Login Settings](/SpaceK33z/web-to-plex/wiki/-Plex-Login)
-    * [Advance Settings](/SpaceK33z/web-to-plex/wiki/-Plex-Advance)
-* [Default Sites](/SpaceK33z/web-to-plex/wiki/-Sites-Default)
-* [Experimental Sites](/SpaceK33z/web-to-plex/wiki/-Sites-Experimental)
-* [Media Handling](/SpaceK33z/web-to-plex/wiki/-Media)
-* [Notification Settings](/SpaceK33z/web-to-plex/wiki/-Notification)
-* [Proxy Settings](/SpaceK33z/web-to-plex/wiki/-Connect-Proxy)
-* [Search Settings](/SpaceK33z/web-to-plex/wiki/-Search)
-* [Theme Settings](/SpaceK33z/web-to-plex/wiki/-Theme)
+    * [Login Settings](/webtoplex/browser-extension/wiki/-Plex-Login)
+    * [Advance Settings](/webtoplex/browser-extension/wiki/-Plex-Advance)
+* [Default Sites](/webtoplex/browser-extension/wiki/-Sites-Default)
+* [Experimental Sites](/webtoplex/browser-extension/wiki/-Sites-Experimental)
+* [Media Handling](/webtoplex/browser-extension/wiki/-Media)
+* [Notification Settings](/webtoplex/browser-extension/wiki/-Notification)
+* [Proxy Settings](/webtoplex/browser-extension/wiki/-Connect-Proxy)
+* [Search Settings](/webtoplex/browser-extension/wiki/-Search)
+* [Theme Settings](/webtoplex/browser-extension/wiki/-Theme)
 </details>
 
 -->
 
 **Issues/Error Reporting**
-* [Issues](/SpaceK33z/web-to-plex/issues)
+* [Issues](/webtoplex/browser-extension/issues)
 * [[Fail Location (Bug Creator)]]
 
 **Change Logs**

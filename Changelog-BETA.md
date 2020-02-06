@@ -163,7 +163,7 @@
 - **Removed manager requirement (Options | Managers)**
     - unintentional feature; would force the user to have at least one valid manager
 - Hid debugging information
-  - see issue [#21](https://github.com/SpaceK33z/web-to-plex/issues/21) 
+  - see issue [#21](https://github.com/SpaceK33z/web-to-plex/issues/21)
 
 ## v3.0.0.0 / [SpaceK33z@934d4c5](https://github.com/SpaceK33z/web-to-plex/commit/934d4c542df495a551769b1188b6cd049f785d18)
 

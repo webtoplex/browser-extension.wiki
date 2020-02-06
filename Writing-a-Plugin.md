@@ -22,10 +22,10 @@
 
 ## Setup
 1. Unpackage Web to Plex, so that you have access to all of its files
-    - Chrome: [src.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/src.zip)
-    - Edge: [win.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/win.zip)
-    - Firefox: [moz.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/moz.zip)
-    - Opera: [opa.zip](https://github.com/SpaceK33z/web-to-plex/blob/master/opa.zip)
+    - Chrome: [src.zip](https://github.com/webtoplex/browser-extension/blob/master/src.zip)
+    - Edge: [win.zip](https://github.com/webtoplex/browser-extension/blob/master/win.zip)
+    - Firefox: [moz.zip](https://github.com/webtoplex/browser-extension/blob/master/moz.zip)
+    - Opera: [opa.zip](https://github.com/webtoplex/browser-extension/blob/master/opa.zip)
 2. Navigate to the appropriate directory (folder)
     - Chrome: `\src`
     - Edge: `\win`
