@@ -412,6 +412,7 @@ let plugin = {
     - `storage` - the user's folder locations of their Managers
     - `quality` `qualities` - the user's quality settings for their Managers
     - `cache` - the user's cached data: permissions, searches, etc.
+        - this permission is **required** in order to use all other permissions
     - `builtin` `plugin` - the user's enabled/disabled sites
     - `api` - the user's external API keys (TMDb, OMDb, etc.)
 - Once the user accepts the prompt, all related values will be available in the `configuration` variable, such as `configuration.TMDbAPI`
