@@ -245,6 +245,7 @@ let plugin = {
 - Some users may not like the default button, and that's OK, there's an option for adding custom buttons
 - First off, do some research on where and what the button should look like (we'll use VRV for this example)
 - **This example uses the `script` namespace (elevated privileges)**
+- In order to use `.stayUnique`, you **must** supply either an `imdb` (IMDbID), `tmdb` (TMDbID), `tvdb` (TVDbID), or `uuid` attribute for the minion
 
 1. Add the `"minion"` method to announce you'll be using custom buttons
     <details>
@@ -376,7 +377,8 @@ let plugin = {
                     // one thing at a time
                     // `addMinions(...minions)`
                         // this tells Web to Plex, "this is a custom button, update it accordingly"
-                    // `...stayUnique( always )`
+                    // `.stayUnique(Boolean always)`
+                        // you must supply `minion` with a valid imdb, tmdb, tvdb, or uuid attribute
                         // if true, the minion(s) will be allowed to be updated individually
                         // if false, the minion(s) will essentially be a copy of the master button (just looks different)
     				element.insertBefore(minion, element.firstElementChild);
