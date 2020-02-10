@@ -237,6 +237,161 @@ let plugin = {
     </details>
 2. There we go. Now our plugin can *correctly* identify a movie or show on Redbox, without bothering to run on pages that are useless to us
 
+---
+---
+---
+
+## Adding custom (Minion) buttons to the page
+- Some users may not like the default button, and that's OK, there's an option for adding custom buttons
+- First off, do some research on where and what the button should look like (we'll use VRV for this example)
+- **This example uses the `script` namespace (elevated privileges)**
+
+1. Add the `"minion"` method to announce you'll be using custom buttons
+    <details>
+    <summary>Example</summary>
+
+    ```javascript
+    let script = {
+    	"url": "*://*.vrv.co/(series|watch(list)?)\\b",
+
+    	"ready": () => {
+    		let img = $('.h-thumbnail > img').first,
+    			pre = $('#content .content .card').first;
+
+    		return (script.getType('list')? pre && pre.textContent: img && img.src) || $('.erc-spinner').empty;
+    	},
+
+    	"init": (ready) => {
+    		let _title, _year, _image, R = RegExp;
+
+    		let type = script.getType(),
+    			title, year, image, options;
+
+    		switch(type) {
+    			case 'movie':
+    			case 'show':
+    				title = $('.series, .series-title, .video-title, [class*="series"] .title, [class*="video"] .title').first;
+    				year  = $('.additional-information-item').first;
+    				image = $('.series-poster img').first;
+
+    				title = title.textContent.replace(/(unrated|mature|tv-?\d{1,2})\s*$/i, '').trim();
+    				year  = year? +year.textContent.replace(/.+(\d{4}).*/, '$1').trim(): 0;
+    				image = (image || {}).src;
+
+    				options = { type, title, year, image };
+    				break;
+
+    			case 'list':
+    				let items = $('#content .content [class$="card"]');
+
+    				options = [];
+
+    				items.forEach(element => {
+    					let option = script.process(element);
+
+    					if(option)
+    						options.push(option);
+    				});
+    				break;
+
+    			default:
+    				return 5000;
+    		}
+
+    		return options;
+    	},
+
+    	"getType": (expected) => {
+    		let type = 'error',
+    			{ pathname } = top.location;
+
+    		type = (/^\/(?:series)\//.test(pathname) || (/^\/(?:watch)\//.test(pathname) && !$('.content .series').empty))?
+    			'show':
+    		(/^\/(?:watch)\//.test(pathname) && $('.content .series').empty)?
+    			'movie':
+    		(/\/(watchlist)\b/i.test(pathname))?
+    			'list':
+    		type;
+
+    		if(expected)
+    			return type == expected;
+
+    		return type;
+    	},
+
+    	"process": (element) => {
+    		let title = $('[class*="content-title"]', element).first,
+    			image = $('[class*="image-poster"]', element).first,
+    			type  = $('[class*="meta-tags"][class*="type"]', element).first;
+
+    		title = title.textContent.trim();
+    		image = image.src;
+    		type  = type.textContent.trim().replace(/[^]*(movie|series)[^]*/i, '$1').toLowerCase();
+
+    		return { type, title, image };
+    	},
+
+        /* This is the `minion` method */
+    	"minions": () => {
+    		let actions = $('.action-buttons, .watchlist-card .c-watchlist-card__actions-wrapper'),
+                    // these are the parent buttons we'll add the minions to
+    			list = script.getType('list');
+
+    		if(actions.empty)
+    			return;
+
+    		let processed;
+
+    		if(!list)
+    			processed = script.init();
+
+    		actions.forEach(element => {
+    			if(list)
+    				processed = script.process($(element).parent('.watchlist-card')[0]);
+
+    			let { type, title } = processed,
+    				uuid = UUID.from({ type, title });
+                    // this is a special `class`
+                    // it creates a unique ID
+                    // it can be used as follows:
+                    // 1. `uuid = new UUID([length = 16[, symbol = "-"]])`
+                        // creates a "random" UUID
+                        // a = new UUID, b = new UUID
+                        // a == b <=> false
+                    // 2. `uuid = UUID.from(object[, seed = 64[, symbol = '-']])`
+                        // creates a UUID using the object as the seed
+                        // a = UUID.from({ name: 'John' }), b = UUID.from({ name: 'John' })
+                        // a == b <=> true
+
+    			let minion = furnish(`a.web-to-plex-minion.${(list? 'c-watchlist-card__icon': 'action-button.c-button')}`, { uuid },
+    				(
+    					list?
+    						furnish('img', { src: IMAGES.icon_16 }):
+    					'Web to Plex'
+    				)
+    			);
+
+    			if(list) {
+    				addMinions(minion).stayUnique(true);
+                    // one thing at a time
+                    // `addMinions(...minions)`
+                        // this tells Web to Plex, "this is a custom button, update it accordingly"
+                    // `...stayUnique( always )`
+                        // if true, the minion(s) will be allowed to be updated individually
+                        // if false, the minion(s) will essentially be a copy of the master button (just looks different)
+    				element.insertBefore(minion, element.firstElementChild);
+    			} else {
+    				addMinions(minion);
+    				setTimeout(() => element.appendChild(minion), 5000);
+    			}
+    		});
+    	},
+    };
+    ```
+    </details>
+
+2. Now that the JS side is handled, you simply insert the CSS, either through the `"init"` method, a custom method, etc.
+
 ----
 ----
 ----
