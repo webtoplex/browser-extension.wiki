@@ -1,5 +1,5 @@
-> ## Advance | Plex Server Options
-> **Use this section to define advance settings for your Plex server.**
+> ## Advanced | Plex Server Options
+> **Use this section to define advanced settings for your Plex server.**
 
 <details><summary><b>Screenshot</b></summary>
 
