@@ -4,8 +4,8 @@
 
 ----
 
-> ## [Advance | Plex Server Options](/webtoplex/browser-extension/wiki/-Plex-Advance)
-> **Use this section to define advance settings for your Plex server.**
+> ## [Advanced | Plex Server Options](/webtoplex/browser-extension/wiki/-Plex-Advanced)
+> **Use this section to define advanced settings for your Plex server.**
 
 ----
 
@@ -81,17 +81,17 @@
 
 ----
 
-> ## [Advance Settings | API Keys](/webtoplex/browser-extension/wiki/-Advance-API)
+> ## [Advanced Settings | API Keys](/webtoplex/browser-extension/wiki/-Advanced-API)
 > **Use this section to define extra API Keys**
 
 ----
 
-> ## [Advance Settings | Data Handling](/webtoplex/browser-extension/wiki/-Advance-Data)
+> ## [Advanced Settings | Data Handling](/webtoplex/browser-extension/wiki/-Advanced-Data)
 > **Use this section to control the extension's data**
 
 ----
 
-> ## [Advance Settings | Developer Options](/webtoplex/browser-extension/wiki/-Advance-Developer)
+> ## [Advanced Settings | Developer Options](/webtoplex/browser-extension/wiki/-Advanced-Developer)
 > **Use this section to control developer options.**
 > *This section may cause data loss!*
 
