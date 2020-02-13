@@ -311,7 +311,7 @@
     - this **will** cause problems for unknowing users
 - Added support for VRV movies
 - **Added the proxy settings**
-  - **Added advance proxy settings**
+  - **Added advanced proxy settings**
 - **Added support for Flickmetrix**
 - **Fixed [#64](https://github.com/SpaceK33z/web-to-plex/issues/64)**
 - Fixed major bug changes (no open issue)
