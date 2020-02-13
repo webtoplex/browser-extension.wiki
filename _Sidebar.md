@@ -13,10 +13,10 @@
 <details>
 <summary><strong>Settings</strong></summary>
 
-* Advance Settings
-    * [API Keys](/webtoplex/browser-extension/wiki/-Advance-API)
-    * [Data Handling](/webtoplex/browser-extension/wiki/-Advance-Data)
-    * [Developer Mode](/webtoplex/browser-extension/wiki/-Advance-Developer)
+* Advanced Settings
+    * [API Keys](/webtoplex/browser-extension/wiki/-Advanced-API)
+    * [Data Handling](/webtoplex/browser-extension/wiki/-Advanced-Data)
+    * [Developer Mode](/webtoplex/browser-extension/wiki/-Advanced-Developer)
 * Manager Settings
     * CouchPotato Settings
         * [Login Settings](/webtoplex/browser-extension/wiki/-CouchPotato-Login)
@@ -34,7 +34,7 @@
         * [Login Settings](/webtoplex/browser-extension/wiki/-Watcher-Login)
 * Plex Settings
     * [Login Settings](/webtoplex/browser-extension/wiki/-Plex-Login)
-    * [Advance Settings](/webtoplex/browser-extension/wiki/-Plex-Advance)
+    * [Advanced Settings](/webtoplex/browser-extension/wiki/-Plex-Advanced)
 * [Default Sites](/webtoplex/browser-extension/wiki/-Sites-Default)
 * [Experimental Sites](/webtoplex/browser-extension/wiki/-Sites-Experimental)
 * [Media Handling](/webtoplex/browser-extension/wiki/-Media)
