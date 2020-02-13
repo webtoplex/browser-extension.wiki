@@ -1,4 +1,4 @@
-> ## Advance Settings | Developer Options
+> ## Advanced Settings | Developer Options
 > **Use this section to control developer options.**
 > *This section may cause data loss!*
 
