@@ -1,4 +1,4 @@
-> ## Advance Settings | Data Handling
+> ## Advanced Settings | Data Handling
 > **Use this section to control the extension's data**
 
 - **Configuration Data** &mdash; use this to backup/restore your current configuration of the extension (excluding cached searches). You **cannot** use this feature if *Data Compression* is enabled
