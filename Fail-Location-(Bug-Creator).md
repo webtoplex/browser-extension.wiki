@@ -17,7 +17,7 @@
 ----
 
 <details>
-<summary>Stable Version &mdash; <code>SpaceK33z:<strong>master</strong></code></summary>
+<summary>Stable Version &mdash; <code>webtoplex:<strong>master</strong></code></summary>
 
 | Identifier | Script Type | Literal Location | Blame Link (New Issue) |
 | ---------- | ----------- | ---------------- | ---- |
@@ -129,7 +129,7 @@
 --------------------------------------------------------------------------------------------------------------------------
 
 <details>
-<summary>Beta Version &mdash; <code>SpaceK33z:<strong>beta-branch</strong></code></summary>
+<summary>Beta Version &mdash; <code>webtoplex:<strong>beta-branch</strong></code></summary>
 
 | Identifier | Script Type | Literal Location | Blame Link (New Issue) |
 | ---------- | ----------- | ---------------- | ---- |
