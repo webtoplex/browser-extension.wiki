@@ -7,6 +7,7 @@
 
 **Developer Center**
 * [[Writing a Plugin]]
+* [[Permissions]]
 
 <!-- Settings -->
 <!--
