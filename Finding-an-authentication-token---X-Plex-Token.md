@@ -2,14 +2,14 @@
 
 While not something most users will need to worry about, sometimes you may need to find the value for an account authentication token, which might be referred to as the `X-Plex-Token` value.
 
-The most common reason you might need it is for debugging purposes when trying to access server endpoints or XML via URL. When you have the Plex Media Server signed in to an account, the server always requires authenticated access, which is where the token comes in.
+The most common reason you might need it is for debugging purposes when trying to access server endpoints or XML via URL. When you have the Plex Media Server signed into an account, the server always requires authenticated access, which is where the token comes in.
 
-> **Tip!**: The method explained in this article will get you a token that is valid temporarily. If you’re using a tool or app that needs more permanent authentication, please sign in to your Plex account instead.
+> **Tip!**: The method explained in this article will get you a token that is valid temporarily. If you’d like a permanent token, please [sign into your Plex account instead](/webtoplex/browser-extension/wiki/-Plex-login).
 
 ## Finding the Token
 Finding a temporary token is pretty simple:
 
-1. Sign in to your Plex account in the [Plex Web App](https://app.plex.tv/desktop)
+1. Sign into your Plex account in the [Plex Web App](https://app.plex.tv/desktop)
 2. Browse to a library item and view the XML for it
 > ![image](https://user-images.githubusercontent.com/8632548/71629337-2dc4b900-2bba-11ea-9b95-69e89400e523.png)
 > ![image](https://user-images.githubusercontent.com/8632548/71629584-8ea0c100-2bbb-11ea-9910-d610fae0642f.png)
