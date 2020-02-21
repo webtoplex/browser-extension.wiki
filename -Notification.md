@@ -3,7 +3,7 @@
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/68888372-0c763f00-06d8-11ea-9bb6-5991eb6ece29.png)
+![image](https://user-images.githubusercontent.com/8632548/74992301-e95cd900-5404-11ea-9f45-5c1a3439b003.png)
 
 </details>
 

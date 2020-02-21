@@ -3,12 +3,12 @@
 
 <details><summary><b>Screenshot</b></summary>
 
-![image](https://user-images.githubusercontent.com/8632548/68888083-7cd09080-06d7-11ea-8778-647d229c32aa.png)
+![image](https://user-images.githubusercontent.com/8632548/74991971-a8fd5b00-5404-11ea-97e8-a89d12e5d980.png)
 
 </details>
 
 You can either:
-1. **Use your Plex token** &mdash; provide a Plex token 
+1. **Use your Plex token** &mdash; provide a Plex token
 2. **Login with Plex** &mdash; login with your Plex credentials (they won't be saved, only the token that Plex returns)
 3. **Attach to Ombi** &mdash; Ombi's Plex token will be used (shared) by the extension
 - **Would you like to use Ombi to fill in your Manager Settings?** &mdash; if **Ombi** is successful, the extension will proceed to fill in your remaining settings using Ombi's configuration
