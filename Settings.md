@@ -81,17 +81,17 @@
 
 ----
 
-> ## [Advanced Settings | API Keys](/webtoplex/browser-extension/wiki/-Advanced-API)
+> ## [Advanced Settings | API Keys](/webtoplex/browser-extension/wiki/Advanced-API)
 > **Use this section to define extra API Keys**
 
 ----
 
-> ## [Advanced Settings | Data Handling](/webtoplex/browser-extension/wiki/-Advanced-Data)
+> ## [Advanced Settings | Data Handling](/webtoplex/browser-extension/wiki/Advanced-Data)
 > **Use this section to control the extension's data**
 
 ----
 
-> ## [Advanced Settings | Developer Options](/webtoplex/browser-extension/wiki/-Advanced-Developer)
+> ## [Advanced Settings | Developer Options](/webtoplex/browser-extension/wiki/Advanced-Developer)
 > **Use this section to control developer options.**
 > *This section may cause data loss!*
 
