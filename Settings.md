@@ -1,10 +1,10 @@
 # Plex Settings
-> ## [Login | Login Settings](/webtoplex/browser-extension/wiki/-Plex-login)
-> **Use this section to provide/obtain a [Plex token](https://support.plex.tv/hc/en-us/articles/204059436-Finding-your-account-token-X-Plex-Token), and determine which server to get data from.**
+> ## [Login | Login Settings](/webtoplex/browser-extension/wiki/Plex-login)
+> **Use this section to provide/obtain a [Plex token](/webtoplex/browser-extension/wiki/Finding-an-authentication-token---X-Plex-Token), and determine which server to get data from.**
 
 ----
 
-> ## [Advanced | Plex Server Options](/webtoplex/browser-extension/wiki/-Plex-Advanced)
+> ## [Advanced | Plex Server Options](/webtoplex/browser-extension/wiki/Plex-Advanced)
 > **Use this section to define advanced settings for your Plex server.**
 
 ----
