@@ -73,7 +73,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 11. [Google Play Store](https://play.google.com/store/movies/)
 12. Google Search (search results)
 13. [iTunes](https://itunes.apple.com/)<sup>3/5</sup>
-14. [Metacritic](http://www.metacritic.com/)<sup>4</sup>
+14. [Metacritic](http://www.metacritic.com/)<sup>4/6</sup>
 15. [Fandango](https://www.fandango.com/)
 16. [Amazon](https://www.amazon.com/)<sup>5</sup>
 17. [Vudu](https://www.vudu.com/)
@@ -83,7 +83,7 @@ The sites used as search engines (IMDb, TMDb, and TVDb) will automatically creat
 21. [ShowRSS](https://showrss.info/)<sup>1</sup> (button isn't meant to appear)
 22. [Netflix](https://netflix.com/)<sup>3</sup>
 23. [Toloka](https://toloka.to/)<sup>6</sup>
-24. [Shana Project](https://www.shanaproject.com/)<sup>6</sup>
+24. [Shana Project](https://www.shanaproject.com/)
 25. [My Anime List](https://myanimelist.com/)<sup>6</sup>
 26. [My Shows](https://en.myshows.me/)<sup>6</sup>
 27. [YouTube](https://youtube.com/)
